@@ -1,0 +1,17 @@
+{
+ "name": "sslb_leopart",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.2301,
+ "chance": 0.1503,
+ "first10_loss": 3.69278,
+ "last10_loss": 1.75982,
+ "gpu_h": 0.042,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 13:34",
+ "notes": "Leopart (Ziegler & Asano 2022) reduced: dense clustering - 64 prototypes, the momentum map of one view is assigned by Sinkhorn-Knopp (eps 0.05) and the matched cells of the other view predict it (swapped CE, tau 0.1). Workshop: ResNet-18 map instead of a ViT, no foreground focusing; pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
